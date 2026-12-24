@@ -321,8 +321,8 @@
        将下面两项替换为 Supabase Project Settings -> API 中的 Project URL
        和 anon/public key。禁止填写 service_role key。
        ============================================================ */
-    const SUPABASE_URL = '在这里填写_SUPABASE_PROJECT_URL';
-    const SUPABASE_ANON_KEY = '在这里填写_SUPABASE_ANON_KEY';
+    const SUPABASE_URL = 'https://oiveuohreypwgjpmzuer.supabase.co';
+    const SUPABASE_ANON_KEY = 'sb_publishable_CTIacVM3-qr5SKKa62MoTw_hUxEjoXs';
     const SUPABASE_CONFIGURED = /^https:\/\//.test(SUPABASE_URL) &&
       !SUPABASE_URL.includes('在这里填写') && !SUPABASE_ANON_KEY.includes('在这里填写');
     const supabase = SUPABASE_CONFIGURED ? createClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
